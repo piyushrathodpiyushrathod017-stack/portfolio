@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#FAFAF8"/>
+  <rect x="0" y="0" width="1200" height="8" fill="#315E91"/>
+  <g font-family="Manrope, Inter, Arial, sans-serif" fill="#20252B">
+    <text x="88" y="190" font-size="30" font-weight="600" letter-spacing="3" fill="#315E91">PIYUSH RATHOD</text>
+    <text x="88" y="300" font-size="74" font-weight="700">AI Web Futurist &amp;</text>
+    <text x="88" y="390" font-size="74" font-weight="700">Technical SEO Engineer</text>
+    <text x="88" y="470" font-size="30" font-weight="500" fill="#68717D">TypeScript · Astro · Node.js · Core Web Vitals</text>
+  </g>
+  <line x1="88" y1="520" x2="1112" y2="520" stroke="#E3E7EB" stroke-width="2"/>
+  <text x="88" y="572" font-family="JetBrains Mono, monospace" font-size="26" fill="#68717D">WEBGROW24  /  PORTFOLIO</text>
+</svg>
