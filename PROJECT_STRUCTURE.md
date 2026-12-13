@@ -3,10 +3,14 @@
 ```
 portfolio/
 ├── index.html                 # SEO + Open Graph metadata, fonts, mount point
+├── resume.html                # Printable resume source (regenerates the PDF below)
 ├── public/
 │   ├── piyush-portrait.jpg     # Real portrait from his public profile
-│   ├── favicon.svg             # Monogram favicon
-│   ├── og-image.svg            # Social share card (replace with PNG for production)
+│   ├── Piyush-Rathod-Resume.pdf # Downloadable resume (generated from resume.html)
+│   ├── favicon.png             # PR monogram favicon (from Piyush's logo)
+│   ├── apple-touch-icon.png    # Full PR logo for touch icons
+│   ├── og-image.png            # 1200×630 social share card
+│   ├── screenshots/            # Real live screenshots of the project websites
 │   ├── robots.txt              # Search engine directives
 │   ├── sitemap.xml             # Single-page sitemap
 │   └── _headers                # Cloudflare Pages headers + asset caching
@@ -20,6 +24,7 @@ portfolio/
 │   │   ├── personal.ts         # Identity, copy, links, navigation
 │   │   ├── skills.ts           # Skill categories
 │   │   ├── projects.ts         # Project cards
+│   │   ├── websites.ts         # Official brand website links
 │   │   └── experience.ts       # Timeline entries
 │   └── components/
 │       ├── Navbar.tsx          # Sticky nav, active section, mobile menu
@@ -27,6 +32,7 @@ portfolio/
 │       ├── About.tsx           # Editorial overview, interests, focus
 │       ├── Skills.tsx          # Skill category cards
 │       ├── Projects.tsx        # Reusable project card + grid
+│       ├── Websites.tsx        # Brand website link cards
 │       ├── Experience.tsx      # Work / education / certification timeline
 │       ├── Contact.tsx         # Validated mailto fallback form
 │       ├── Footer.tsx          # Brand, links, back to top

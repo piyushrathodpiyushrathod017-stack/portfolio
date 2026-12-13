@@ -30,9 +30,9 @@ export interface PersonalInfo {
   interests: string[]
   currentFocus: string[]
   email: string
-  emailPlaceholder?: boolean
+  phone: string
+  phoneHref: string
   resumeUrl: string
-  resumePlaceholder?: boolean
   social: SocialLink[]
 }
 
@@ -55,9 +55,17 @@ export interface Project {
   contribution: string
   tags: string[]
   accent: string
+  image?: string
   liveUrl?: string
   sourceUrl?: string
   linksPlaceholder?: boolean
+}
+
+export interface WebsiteItem {
+  name: string
+  description: string
+  url: string
+  domain: string
 }
 
 export interface TimelineEntry {

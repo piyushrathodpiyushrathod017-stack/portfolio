@@ -1,19 +1,19 @@
 import type { TimelineEntry } from '../types'
 
 /**
- * Piyush works at WebGrow24 (confirmed directly by him). Roles below are the
- * titles from his public profiles, attributed to WebGrow24.
- * Education and certifications are clearly marked placeholders — replace
- * them with real details in this file before publishing.
+ * Piyush works at WebGrow24 (confirmed by him on LinkedIn and directly).
+ * Role titles come from his LinkedIn headline and public profiles; education
+ * is the university listed on his LinkedIn profile. No start dates or
+ * certifications are listed there, so none are shown.
  */
 export const timeline: TimelineEntry[] = [
   {
     kind: 'work',
-    role: 'AI Web Futurist',
+    role: 'FullStack AI Coder',
     organization: 'WebGrow24',
     period: 'Present',
     description:
-      'Builds the WebGrow24, HostNode24 and FinTax24 surfaces with a forward-leaning, AI-assisted engineering practice.',
+      'Builds the WebGrow24, HostNode24 and FinTax24 surfaces with a forward-leaning, AI-assisted engineering practice, across web application development.',
     points: [
       'Astro and TypeScript on the front end, Node services in the middle.',
       'Keeps the portfolio current by shipping the small wins from new tools.',
@@ -35,18 +35,9 @@ export const timeline: TimelineEntry[] = [
   },
   {
     kind: 'education',
-    role: 'Degree / field of study',
-    organization: 'University / institute',
-    period: 'Year – Year',
-    description: 'Add your education details in src/data/experience.ts.',
-    placeholder: true,
-  },
-  {
-    kind: 'certification',
-    role: 'Certification name',
-    organization: 'Issuing organisation',
-    period: 'Year',
-    description: 'Add any certifications in src/data/experience.ts.',
-    placeholder: true,
+    role: 'Maharaja Krishnakumarsinhji Bhavnagar University (MKBU)',
+    organization: 'Bhavnagar, Gujarat',
+    period: '',
+    description: 'University education in Bhavnagar, Gujarat — as listed on LinkedIn.',
   },
 ]

@@ -50,8 +50,7 @@ export function Hero() {
               </a>
               <SmartLink
                 href={personal.resumeUrl}
-                placeholder={personal.resumePlaceholder}
-                title="Add your resume URL in src/data/personal.ts"
+                title="Download resume PDF"
                 className="inline-flex h-11 items-center justify-center gap-2 rounded-md border border-line bg-paper px-5 text-sm font-semibold text-ink transition-all hover:-translate-y-0.5 hover:border-accent-soft hover:text-accent"
               >
                 <Download size={16} strokeWidth={1.9} aria-hidden="true" />

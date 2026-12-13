@@ -2,26 +2,24 @@ import type { ContactCopy, NavItem, PersonalInfo } from '../types'
 
 /**
  * Identity, copy and links.
- * Roles and products come from the public profiles cited in README.md.
- * Piyush confirmed directly that he works at WebGrow24 — that is the only
- * employer attributed anywhere in this portfolio.
- *
- * Anything marked `placeholder` is a deliberate editable stand-in. Replace it
- * with real details before publishing — see README.md.
+ * Headline, location, education, email and phone come from Piyush's own
+ * LinkedIn profile (confirmed by him directly). Roles and products are also
+ * reflected on his public profiles cited in README.md. He works at
+ * WebGrow24 — that is the only employer attributed anywhere in this portfolio.
  */
 export const personal: PersonalInfo = {
   name: 'Piyush Rathod',
   initials: 'PR',
-  role: 'AI Web Futurist',
+  role: 'FullStack AI Coder',
   secondaryRole: 'Technical SEO Engineer',
   organization: 'WebGrow24',
   status: 'Working at WebGrow24',
-  location: 'India',
+  location: 'Palitana, Gujarat, India',
   portrait: '/piyush-portrait.jpg',
 
   heroHeading: 'Engineering the web that thinks ahead.',
   heroLead:
-    "I'm Piyush Rathod, an AI web futurist and technical SEO engineer at WebGrow24. I work on the WebGrow24, HostNode24 and FinTax24 surfaces, plus the SEOKit24 browser tools — with TypeScript and Astro on the front end and Node services in the middle.",
+    "I'm Piyush Rathod, a FullStack AI coder and technical SEO engineer at WebGrow24. I work on the WebGrow24, HostNode24 and FinTax24 surfaces, plus the SEOKit24 browser tools — with TypeScript and Astro on the front end and Node services in the middle.",
 
   intro: [
     'I work at the intersection of engineering and search. My day-to-day is split between shipping product surfaces at WebGrow24 and digging through crawlers, canonical tags and Search Console data to find out why a page is not doing what it should.',
@@ -44,22 +42,16 @@ export const personal: PersonalInfo = {
   ],
   currentFocus: ['WebGrow24', 'HostNode24', 'FinTax24', 'SEOKit24'],
 
-  email: 'hello@yourdomain.com',
-  emailPlaceholder: true,
-  resumeUrl: '',
-  resumePlaceholder: true,
+  email: 'piyushvipulbhairathod302@gmail.com',
+  phone: '+91 63532 43596',
+  phoneHref: 'tel:+916353243596',
+  resumeUrl: '/Piyush-Rathod-Resume.pdf',
 
   social: [
     {
       label: 'LinkedIn',
-      href: 'https://www.linkedin.com/in/piyush-rathod-3668a5427',
+      href: 'https://www.linkedin.com/in/piyush-vipulbhai-rathod-07267a424',
       icon: 'linkedin',
-    },
-    {
-      label: 'GitHub',
-      href: '',
-      icon: 'github',
-      placeholder: true,
     },
     {
       label: 'WebGrow24',
@@ -87,5 +79,5 @@ export const contactCopy: ContactCopy = {
   heading: 'Let’s build something that holds up.',
   lead: 'If you are working on a product that needs careful engineering, fast pages and search that actually works, I would like to hear about it.',
   formNote:
-    'This form opens your email app with the message pre-filled — nothing is submitted to a server. Replace the placeholder address in src/data/personal.ts to make it live.',
+    'This form opens your email app with the message pre-filled — nothing is submitted to a server. You can also reach me directly by email, phone or LinkedIn.',
 }

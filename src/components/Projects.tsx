@@ -1,4 +1,4 @@
-import { ArrowUpRight, ExternalLink, Github } from 'lucide-react'
+import { ArrowUpRight, ExternalLink } from 'lucide-react'
 import { projects } from '../data/projects'
 import type { Project } from '../types'
 import { Reveal } from './Reveal'
@@ -12,27 +12,43 @@ function ProjectCard({ project }: { project: Project }) {
   return (
     <article className="group flex h-full flex-col overflow-hidden rounded-lg border border-line bg-paper transition-all duration-300 hover:-translate-y-1 hover:shadow-lift">
       <div className="relative aspect-[16/10] overflow-hidden border-b border-line bg-surface">
-        <div className="dot-grid absolute inset-0 opacity-60 transition-transform duration-500 group-hover:scale-105" aria-hidden="true" />
-        <div className="relative flex h-full flex-col p-6">
-          <div className="flex items-center gap-1.5" aria-hidden="true">
-            <span className="h-2 w-2 rounded-full bg-line" />
-            <span className="h-2 w-2 rounded-full bg-line" />
-            <span className="h-2 w-2 rounded-full bg-line" />
-            <span className="ml-3 font-code text-[9px] tracking-[0.14em] text-muted uppercase">
+        {project.image ? (
+          <>
+            <img
+              src={project.image}
+              alt={`Screenshot of the ${project.title} website`}
+              loading="lazy"
+              className="absolute inset-0 h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
+            />
+            <span className="absolute top-4 left-4 rounded-sm bg-paper/90 px-2.5 py-1 font-code text-[9px] tracking-[0.14em] text-muted uppercase backdrop-blur-sm">
               {project.kind}
             </span>
-          </div>
-          <div className="mt-auto">
-            <span
-              className="font-code text-[11px] font-medium tracking-[0.16em] uppercase"
-              style={{ color: project.accent }}
-            >
-              {project.title}
-            </span>
-            <div className="mt-3 h-[3px] w-20 rounded-full" style={{ backgroundColor: project.accent }} aria-hidden="true" />
-            <div className="mt-2 h-[3px] w-12 rounded-full bg-line" aria-hidden="true" />
-          </div>
-        </div>
+          </>
+        ) : (
+          <>
+            <div className="dot-grid absolute inset-0 opacity-60 transition-transform duration-500 group-hover:scale-105" aria-hidden="true" />
+            <div className="relative flex h-full flex-col p-6">
+              <div className="flex items-center gap-1.5" aria-hidden="true">
+                <span className="h-2 w-2 rounded-full bg-line" />
+                <span className="h-2 w-2 rounded-full bg-line" />
+                <span className="h-2 w-2 rounded-full bg-line" />
+                <span className="ml-3 font-code text-[9px] tracking-[0.14em] text-muted uppercase">
+                  {project.kind}
+                </span>
+              </div>
+              <div className="mt-auto">
+                <span
+                  className="font-code text-[11px] font-medium tracking-[0.16em] uppercase"
+                  style={{ color: project.accent }}
+                >
+                  {project.title}
+                </span>
+                <div className="mt-3 h-[3px] w-20 rounded-full" style={{ backgroundColor: project.accent }} aria-hidden="true" />
+                <div className="mt-2 h-[3px] w-12 rounded-full bg-line" aria-hidden="true" />
+              </div>
+            </div>
+          </>
+        )}
       </div>
 
       <div className="flex flex-1 flex-col p-6 sm:p-7">
@@ -67,15 +83,6 @@ function ProjectCard({ project }: { project: Project }) {
             <ExternalLink size={14} strokeWidth={2} aria-hidden="true" />
             Live site
           </SmartLink>
-          <SmartLink
-            href={project.sourceUrl}
-            placeholder
-            title="No public repository is listed for this product"
-            className={linkClasses}
-          >
-            <Github size={14} strokeWidth={2} aria-hidden="true" />
-            Source
-          </SmartLink>
           <ArrowUpRight size={14} className="ml-auto text-line" aria-hidden="true" />
         </div>
       </div>
@@ -89,7 +96,7 @@ export function Projects() {
       id="projects"
       eyebrow="Selected work"
       title="Products built, not mockups."
-      description="Public surfaces built at WebGrow24. Descriptions stay close to what is publicly documented — no invented metrics or repo links."
+      description="Client websites built at WebGrow24, plus product surfaces from the same team. Descriptions stay close to what is publicly documented — no invented metrics."
       surface
     >
       <div className="grid gap-6 sm:grid-cols-2">

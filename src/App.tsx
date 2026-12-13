@@ -6,6 +6,7 @@ import { Hero } from './components/Hero'
 import { Navbar } from './components/Navbar'
 import { Projects } from './components/Projects'
 import { Skills } from './components/Skills'
+import { Websites } from './components/Websites'
 
 export default function App() {
   return (
@@ -22,6 +23,7 @@ export default function App() {
         <About />
         <Skills />
         <Projects />
+        <Websites />
         <Experience />
         <Contact />
       </main>

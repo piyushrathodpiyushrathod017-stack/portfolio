@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Piyush Rathod — Resume</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      @page {
+        size: A4;
+        margin: 11mm 13mm 10mm;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: "Inter", Arial, sans-serif;
+        color: #20252b;
+        font-size: 9.5pt;
+        line-height: 1.38;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      /* Header */
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+        gap: 24px;
+        border-bottom: 2.5px solid #315e91;
+        padding-bottom: 9px;
+      }
+      h1 {
+        font-family: "Playfair Display", Georgia, serif;
+        font-size: 27pt;
+        font-weight: 700;
+        letter-spacing: 0.01em;
+        line-height: 1.05;
+      }
+      .headline {
+        margin-top: 4px;
+        font-family: "Manrope", Arial, sans-serif;
+        font-size: 11pt;
+        font-weight: 700;
+        color: #315e91;
+      }
+      .contact {
+        text-align: right;
+        font-family: "JetBrains Mono", monospace;
+        font-size: 8.3pt;
+        line-height: 1.65;
+        color: #68717d;
+        white-space: nowrap;
+      }
+      .contact a:hover {
+        color: #315e91;
+      }
+
+      /* Sections */
+      h2 {
+        font-family: "Manrope", Arial, sans-serif;
+        font-size: 10pt;
+        font-weight: 800;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: #315e91;
+        margin: 11px 0 6px;
+        border-bottom: 1px solid #e3e7eb;
+        padding-bottom: 4px;
+      }
+      p {
+        color: #3c434c;
+      }
+
+      /* Entries */
+      .entry {
+        margin-top: 7px;
+      }
+      .entry:first-of-type {
+        margin-top: 2px;
+      }
+      .role-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 14px;
+      }
+      .role-title {
+        font-family: "Manrope", Arial, sans-serif;
+        font-size: 11pt;
+        font-weight: 700;
+      }
+      .role-org {
+        font-weight: 600;
+        color: #315e91;
+      }
+      .period {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 8.3pt;
+        color: #68717d;
+        white-space: nowrap;
+      }
+      ul {
+        margin: 4px 0 0 15px;
+      }
+      li {
+        color: #3c434c;
+        margin-top: 2px;
+      }
+      li::marker {
+        color: #527da8;
+      }
+      .client-name {
+        font-family: "Manrope", Arial, sans-serif;
+        font-weight: 700;
+        color: #20252b;
+      }
+      .client-url {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 8.5pt;
+        color: #315e91;
+      }
+
+      /* Skills */
+      .skills-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        column-gap: 28px;
+      }
+      .skills-grid p {
+        margin-top: 4px;
+      }
+      .skills-grid strong {
+        font-family: "Manrope", Arial, sans-serif;
+        font-size: 9pt;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        color: #20252b;
+      }
+
+      footer {
+        margin-top: 11px;
+        border-top: 1px solid #e3e7eb;
+        padding-top: 8px;
+        display: flex;
+        justify-content: space-between;
+        font-family: "JetBrains Mono", monospace;
+        font-size: 8.3pt;
+        color: #68717d;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div>
+        <h1>Piyush Vipulbhai Rathod</h1>
+        <p class="headline">FullStack AI Coder @ WebGrow24 | Web Application Development</p>
+      </div>
+      <div class="contact">
+        <div>Palitana, Gujarat, India</div>
+        <div><a href="mailto:piyushvipulbhairathod302@gmail.com">piyushvipulbhairathod302@gmail.com</a></div>
+        <div><a href="tel:+916353243596">+91 63532 43596</a></div>
+        <div>
+          <a href="https://www.linkedin.com/in/piyush-vipulbhai-rathod-07267a424"
+            >linkedin.com/in/piyush-vipulbhai-rathod-07267a424</a
+          >
+        </div>
+        <div><a href="https://piyushrathod.pages.dev">piyushrathod.pages.dev</a></div>
+      </div>
+    </header>
+
+    <h2>Professional Summary</h2>
+    <p>
+      FullStack AI coder and technical SEO engineer at WebGrow24, based in Palitana, Gujarat.
+      Builds web applications and product surfaces end-to-end — Astro and TypeScript on the front
+      end, Node services in the middle — and investigates the search mechanics behind them in
+      Search Console and crawler data. Vendor-neutral by habit: boring, well-understood tools
+      chosen for the problem, with performance and crawlability treated as design constraints,
+      not an afterthought.
+    </p>
+
+    <h2>Experience</h2>
+    <div class="entry">
+      <div class="role-head">
+        <p><span class="role-title">FullStack AI Coder</span> · <span class="role-org">WebGrow24</span></p>
+        <span class="period">Present</span>
+      </div>
+      <ul>
+        <li>Builds the WebGrow24, HostNode24 and FinTax24 product surfaces with an AI-assisted engineering practice.</li>
+        <li>Ships client websites and storefronts for Indian SMBs — product catalogues, enquiry and WhatsApp ordering flows.</li>
+        <li>Keeps the stack current by adopting new tools only where they genuinely save time, keeping the architecture reusable.</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="role-head">
+        <p><span class="role-title">Technical SEO Engineer</span> · <span class="role-org">WebGrow24 · SEOKit24</span></p>
+        <span class="period">Present</span>
+      </div>
+      <ul>
+        <li>Builds SEOKit24's 13 free, browser-only SEO tools — no signup, nothing leaves the tab.</li>
+        <li>Runs canonical audits and duplicate-content investigations across client sites from real crawler data.</li>
+        <li>Author of 33 published guides and articles on technical SEO, Core Web Vitals and JavaScript rendering.</li>
+      </ul>
+    </div>
+
+    <h2>Selected Client Work — WebGrow24</h2>
+    <div class="entry">
+      <p>
+        <span class="client-name">Punam Oil Depo</span> · <span class="client-url">punamoildepo.com</span>
+      </p>
+      <p>Business website for a Palitana edible-oil depot: product catalogue, batch factory locator and enquiry flow.</p>
+    </div>
+    <div class="entry">
+      <p>
+        <span class="client-name">ITRefurb</span> · <span class="client-url">itrefurb.in</span>
+      </p>
+      <p>Next.js storefront for refurbished IT equipment: category catalogue, 5-step QC process and WhatsApp ordering.</p>
+    </div>
+    <div class="entry">
+      <p>
+        <span class="client-name">ABMCO</span> · <span class="client-url">abmco.in</span>
+      </p>
+      <p>Website for a Hyderabad CA firm: services, team pages, free tax calculators and blog.</p>
+    </div>
+
+    <h2>Technical Skills</h2>
+    <div class="skills-grid">
+      <p><strong>Frontend</strong><br />React · Astro · Next.js · Tailwind CSS · Semantic HTML &amp; CSS</p>
+      <p><strong>Backend</strong><br />Node.js · NestJS · FastAPI · REST APIs · Cloudflare Workers</p>
+      <p><strong>Languages</strong><br />TypeScript · JavaScript · Python · SQL · Go</p>
+      <p><strong>Databases</strong><br />PostgreSQL · MongoDB · Drizzle ORM · Prisma · Pinecone</p>
+      <p><strong>Tools &amp; Platforms</strong><br />Git &amp; GitHub · GitHub Actions · Docker · Cloudflare · Playwright · Lighthouse · Search Console · Figma</p>
+      <p><strong>Focus Areas</strong><br />Technical SEO · Core Web Vitals · JavaScript SEO · Performance audits · Indexation</p>
+    </div>
+
+    <h2>Education</h2>
+    <div class="role-head">
+      <p><span class="role-title">Maharaja Krishnakumarsinhji Bhavnagar University (MKBU)</span></p>
+      <span class="period">Bhavnagar, Gujarat</span>
+    </div>
+
+    <footer>
+      <span>References available on request</span>
+      <span>piyushrathod.pages.dev</span>
+    </footer>
+  </body>
+</html>

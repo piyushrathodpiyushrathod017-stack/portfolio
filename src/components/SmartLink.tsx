@@ -40,6 +40,7 @@ export function SmartLink({
   return (
     <a
       href={href}
+      download={href.endsWith('.pdf') ? '' : undefined}
       target={isExternal ? '_blank' : undefined}
       rel={isExternal ? 'noopener noreferrer' : undefined}
       className={className}

@@ -32,12 +32,10 @@ function validate(values: FormValues): FormErrors {
 export function Contact() {
   const [values, setValues] = useState<FormValues>(emptyForm)
   const [errors, setErrors] = useState<FormErrors>({})
-  const [notice, setNotice] = useState<string | null>(null)
 
   const update = (field: keyof FormValues) => (event: ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     setValues((current) => ({ ...current, [field]: event.target.value }))
     setErrors((current) => ({ ...current, [field]: undefined }))
-    setNotice(null)
   }
 
   function handleSubmit(event: FormEvent<HTMLFormElement>) {
@@ -46,11 +44,6 @@ export function Contact() {
     setErrors(nextErrors)
 
     if (Object.keys(nextErrors).length > 0) return
-
-    if (personal.emailPlaceholder) {
-      setNotice('Set a real email address in src/data/personal.ts before using this form.')
-      return
-    }
 
     const subject = encodeURIComponent(`[Portfolio] ${values.subject.trim()}`)
     const body = encodeURIComponent(
@@ -80,14 +73,28 @@ export function Contact() {
                 Email
               </span>
               <p className="mt-3 text-lg font-medium break-all">
-                {personal.email}
-                {personal.emailPlaceholder && (
-                  <span className="ml-2 align-middle font-code text-[9px] tracking-wider text-muted uppercase">
-                    Placeholder
-                  </span>
-                )}
+                <a
+                  href={`mailto:${personal.email}`}
+                  className="transition-colors hover:text-accent"
+                >
+                  {personal.email}
+                </a>
               </p>
               <p className="mt-3 max-w-sm text-[13px] leading-relaxed text-muted">{contactCopy.formNote}</p>
+            </div>
+
+            <div className="mt-10 border-t border-line pt-7">
+              <span className="font-code text-[10px] font-medium tracking-[0.18em] text-accent uppercase">
+                Phone
+              </span>
+              <p className="mt-3 text-lg font-medium">
+                <a href={personal.phoneHref} className="transition-colors hover:text-accent">
+                  {personal.phone}
+                </a>
+              </p>
+              <p className="mt-3 max-w-sm text-[13px] leading-relaxed text-muted">
+                Based in Palitana, Gujarat, India.
+              </p>
             </div>
 
             <div className="mt-10 border-t border-line pt-7">
@@ -197,15 +204,6 @@ export function Contact() {
               </button>
               <span className="font-code text-[10px] tracking-wide text-muted">NO SERVER SUBMISSION</span>
             </div>
-
-            {notice && (
-              <p
-                role="status"
-                className="mt-5 rounded-md border border-line bg-surface px-4 py-3 text-[13px] text-ink"
-              >
-                {notice}
-              </p>
-            )}
           </form>
         </Reveal>
       </div>

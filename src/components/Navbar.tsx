@@ -64,12 +64,11 @@ export function Navbar() {
           className="group flex items-center gap-3"
           aria-label={`${personal.name} — back to top`}
         >
-          <span className="flex h-9 w-9 items-center justify-center rounded-md bg-ink font-heading text-[13px] font-semibold tracking-tight text-white transition-colors group-hover:bg-accent">
-            {personal.initials}
-          </span>
-          <span className="hidden flex-col leading-tight sm:flex">
-            <span className="text-[13px] font-semibold tracking-tight">{personal.name}</span>
-            <span className="font-code text-[10px] tracking-wide text-muted uppercase">
+          <span className="flex flex-col leading-tight">
+            <span className="font-heading text-[15px] font-bold tracking-[0.14em] text-ink transition-colors group-hover:text-accent sm:text-[17px]">
+              PIYUSHRATHOD
+            </span>
+            <span className="font-code text-[9px] tracking-[0.22em] text-muted uppercase">
               {personal.organization}
             </span>
           </span>
@@ -98,8 +97,7 @@ export function Navbar() {
           </ul>
           <SmartLink
             href={personal.resumeUrl}
-            placeholder={personal.resumePlaceholder}
-            title="Add your resume URL in src/data/personal.ts"
+            title="Download resume PDF"
             className={resumeClasses}
           >
             <Download size={15} strokeWidth={2} aria-hidden="true" />
@@ -147,8 +145,7 @@ export function Navbar() {
               </ul>
               <SmartLink
                 href={personal.resumeUrl}
-                placeholder={personal.resumePlaceholder}
-                title="Add your resume URL in src/data/personal.ts"
+                    title="Download resume PDF"
                 className={`${resumeClasses} mt-5 w-full`}
               >
                 <Download size={15} strokeWidth={2} aria-hidden="true" />

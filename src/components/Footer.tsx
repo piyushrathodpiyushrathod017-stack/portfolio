@@ -10,11 +10,10 @@ export function Footer() {
       <div className="container-page py-14">
         <div className="flex flex-col gap-10 md:flex-row md:items-start md:justify-between">
           <div className="max-w-sm">
-            <div className="flex items-center gap-3">
-              <span className="flex h-9 w-9 items-center justify-center rounded-md bg-ink font-heading text-[13px] font-semibold text-white">
-                {personal.initials}
+            <div className="flex items-center">
+              <span className="font-heading text-lg font-bold tracking-[0.14em] text-ink">
+                PIYUSHRATHOD
               </span>
-              <span className="text-[15px] font-semibold tracking-tight">{personal.name}</span>
             </div>
             <p className="mt-4 text-[13px] leading-relaxed text-muted">
               {personal.role} and {personal.secondaryRole} at {personal.organization}. Building fast,

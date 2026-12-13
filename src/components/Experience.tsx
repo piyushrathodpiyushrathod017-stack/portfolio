@@ -36,7 +36,9 @@ function TimelineItem({ entry }: { entry: TimelineEntry }) {
         </div>
         <h3 className="mt-2 text-lg font-semibold tracking-[-0.015em]">{entry.role}</h3>
         <p className="mt-1 text-sm font-medium text-muted">{entry.organization}</p>
-        <p className="mt-2 font-code text-[11px] tracking-wide text-muted/80">{entry.period}</p>
+        {entry.period && (
+          <p className="mt-2 font-code text-[11px] tracking-wide text-muted/80">{entry.period}</p>
+        )}
       </div>
 
       <div className="pl-8 lg:pl-12">
@@ -62,7 +64,7 @@ export function Experience() {
       id="experience"
       eyebrow="Experience & education"
       title="Where the work happens."
-      description="Roles at WebGrow24, including the SEOKit24 tools. Education and certification entries are marked samples until real details are added."
+      description="Roles at WebGrow24, including the SEOKit24 tools, plus education from LinkedIn."
     >
       <div className="relative">
         <div className="absolute top-2 bottom-2 left-[10px] w-px bg-line lg:left-1/2" aria-hidden="true" />
