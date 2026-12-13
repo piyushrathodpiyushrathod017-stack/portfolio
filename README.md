@@ -61,10 +61,9 @@ The following values are deliberate, clearly marked placeholders because no veri
 
 Identity, roles, products and skills were taken from public profiles, without inventing history or metrics:
 
-- <https://www.24squad.in/people/piyush-rathod/>
 - <https://seokit24.com/author/piyush-rathod/>
 - <https://www.webgrow24.com/technologies>
-- Piyush also confirmed directly that he works at WebGrow24; this is reflected in the status line and experience timeline.
+- Piyush confirmed directly that he works at WebGrow24, and asked that no other company name be written on the site. WebGrow24 is therefore the only employer attributed anywhere in this portfolio.
 
 ## Design tokens
 

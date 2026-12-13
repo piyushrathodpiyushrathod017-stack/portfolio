@@ -4,7 +4,6 @@ import type { SkillCategory } from '../types'
  * Curated from the technologies his work actually touches:
  *  - https://www.webgrow24.com/technologies
  *  - https://seokit24.com/author/piyush-rathod/
- *  - https://www.24squad.in/people/piyush-rathod/
  *
  * No invented proficiency percentages — just tools and how they are used.
  */

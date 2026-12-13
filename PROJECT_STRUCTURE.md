@@ -4,7 +4,7 @@
 portfolio/
 ├── index.html                 # SEO + Open Graph metadata, fonts, mount point
 ├── public/
-│   ├── piyush-portrait.jpg     # Real portrait from the public 24Squad profile
+│   ├── piyush-portrait.jpg     # Real portrait from his public profile
 │   ├── favicon.svg             # Monogram favicon
 │   ├── og-image.svg            # Social share card (replace with PNG for production)
 │   ├── robots.txt              # Search engine directives

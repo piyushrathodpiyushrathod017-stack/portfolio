@@ -7,7 +7,7 @@
 - [x] Added Manrope / Inter / JetBrains Mono fonts with fallbacks.
 - [x] Built all sections: navigation, hero, about, skills, projects, experience, contact, footer.
 - [x] Curated real skills from the WebGrow24 technologies catalogue and the public profiles.
-- [x] Added "Working at WebGrow24 · 24Squad" to the status and experience timeline, as confirmed by Piyush.
+- [x] Added "Working at WebGrow24" to the status and experience timeline, as confirmed by Piyush. No other company name is written anywhere on the site.
 - [x] Used only publicly documented roles, products and descriptions — no invented history or metrics.
 - [x] Added reusable components and separate data files.
 - [x] Added form validation with a documented `mailto:` fallback (no fake success state).
